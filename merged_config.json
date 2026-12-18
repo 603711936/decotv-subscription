@@ -424,12 +424,6 @@
       "detail": "https://bhziyuan.com",
       "is_adult": false
     },
-    "api.apibdzy.com": {
-      "name": "🎬百度云资源站",
-      "api": "https://api.apibdzy.com/api.php/provide/vod",
-      "detail": "https://api.apibdzy.com",
-      "is_adult": false
-    },
     "api.vnzyz.com": {
       "name": "🎬越南资源站",
       "api": "https://api.vnzyz.com/api.php/provide/vod",
